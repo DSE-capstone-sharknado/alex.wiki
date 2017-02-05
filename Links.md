@@ -1,0 +1,1 @@
+http://katbailey.github.io/post/matrix-factorization-with-tensorflow/
